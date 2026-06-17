@@ -14,24 +14,13 @@ python3 -m pip install -r requirements.txt
 
 ## Run
 
-```bash
-python3 run_local.py
-```
+Open `Bayesian_GOH.ipynb` in Jupyter or VS Code. Set `T_exp` and `Vol` near the top to pick the day × volume group to fit, then run cells top to bottom. The notebook produces:
 
-Fits all 8 day × volume groups (4 chains each), then generates the figures. Typical runtime: 4–10 hours on a laptop.
+- `post_<T_exp>days_<Vol>mL.npz` — saved posterior
+- Posterior histograms per parameter, per specimen + a pooled row
+- Fits vs data per specimen with ±1σ predictive band
 
-To run a single group (~30–90 min):
-
-```bash
-python3 run_local.py --groups 6
-```
-
-## Outputs
-
-- `posteriors_local/` — MCMC archives, one per group
-- `figures_local/` — posterior atlas + per-specimen fits-vs-data
-- `figures_atlas_kde_local/` — σ_fib KDE atlas
-- `figures_corner_local/` — corner plots
+Typical runtime per group on a laptop: ~30–90 min for MCMC plus a few minutes for plotting.
 
 ## License
 
