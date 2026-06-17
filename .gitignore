@@ -1,3 +1,6 @@
+# Editor / sed backups
+*.bak
+
 # Python
 __pycache__/
 *.pyc
