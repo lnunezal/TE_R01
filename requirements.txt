@@ -1,0 +1,6 @@
+numpyro>=0.13
+jax[cpu]>=0.4.20
+numpy
+scipy
+pandas
+matplotlib
